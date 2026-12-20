@@ -1,2 +1,3 @@
-# qatar-balance-check
-Qatar Mobile Balance Check: All Guides
+# Qatar Mobile Balance Check: All Guides
+
+Independent guides: https://LeminGrass23.github.io/qatar-balance-check/
